@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PLK Sidoarjo - Pusat Layanan Kesehatan Sidoarjo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="brand">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M19 3H5C3.89543 3 3 3.89543 3 5V19C3 20.1046 3.89543 21 5 21H19C20.1046 21 21 20.1046 21 19V5C21 3.89543 20.1046 3 19 3Z" fill="currentColor" fill-opacity="0.2"/>
+                    <path d="M16 10.5H13.5V8C13.5 7.17157 12.8284 6.5 12 6.5C11.1716 6.5 10.5 7.17157 10.5 8V10.5H8C7.17157 10.5 6.5 11.1716 6.5 12C6.5 12.8284 7.17157 13.5 8 13.5H10.5V16C10.5 16.8284 11.1716 17.5 12 17.5C12.8284 17.5 13.5 16.8284 13.5 16V13.5H16C16.8284 13.5 17.5 12.8284 17.5 12C17.5 11.1716 16.8284 10.5 16 10.5Z" fill="currentColor"/>
+                </svg> PLK Sidoarjo
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#beranda" class="active">Beranda</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#layanan">Layanan</a></li>
+                <li><a href="#dokter">Dokter</a></li>
+                <li><a href="#booking" class="btn-nav-booking">Buat Janji</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="running-text-container">
+        <div class="running-text">
+            <span>✨ Jaga kesehatan Anda dengan rutin berolahraga dan mengonsumsi makanan bergizi. &nbsp;&bull;&nbsp; Cuci tangan pakai sabun sebelum dan sesudah beraktivitas. &nbsp;&bull;&nbsp; Konsultasikan keluhan kesehatan Anda sedini mungkin kepada ahlinya. &nbsp;&bull;&nbsp; Hindari stres berlebihan dan pastikan istirahat yang cukup setiap hari. ✨</span>
+        </div>
+    </div>
+
+    <section id="beranda" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Layanan Kesehatan Terpercaya di Sidoarjo</h1>
+                <p>PLK Sidoarjo hadir memberikan pelayanan medis profesional, ramah, dan fasilitas modern untuk menjaga kualitas kesehatan Anda dan keluarga tercinta.</p>
+                <div class="hero-btns">
+                    <a href="#booking" class="btn btn-primary">Daftar Sekarang</a>
+                    <a href="#jadwal" class="btn btn-outline">Lihat Jadwal</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image">
+                    <img src="images/gedung-uc-2.jpg" alt="Pelayanan Klinik">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tentang" class="section-padding tentang">
+        <div class="container">
+            <div class="tentang-grid">
+                <div class="tentang-img">
+                    <img src="images/dokter.jpeg" alt="Gedung Klinik" style="width:100%; border-radius:20px;">
+                </div>
+                <div class="tentang-text">
+                    <h2 class="section-title" style="text-align: left;">Tentang PLK Sidoarjo</h2>
+                    <p>Pusat Layanan Kesehatan (PLK) Sidoarjo merupakan fasilitas medis terpadu yang didedikasikan untuk memberikan layanan dasar dan spesialis yang prima bagi masyarakat lokal. Didukung oleh tenaga medis berpengalaman dan teknologi modern,
+                        kami mengutamakan keselamatan dan kenyamanan pasien.</p>
+                    <p>Komitmen kami adalah menjadi mitra kesehatan yang andal, solutif, dan mengedepankan etika profesi yang tinggi demi mencapai kualitas hidup masyarakat Sidoarjo yang lebih baik.</p>
+                    <div class="features">
+                        <div class="feature-item">
+                            <svg viewBox="0 0 24 24"><path d="M12 2L21 6V11C21 16.55 17.16 21.74 12 23C6.84 21.74 3 16.55 3 11V6L12 2ZM12 11.99H7V13.99H12V18.99H14V13.99H19V11.99H14V6.99H12V11.99Z"/></svg>
+                            <div>
+                                <strong>Pelayanan Prima</strong>
+                                <p style="font-size: 0.9rem; margin-bottom: 0;">Fokus pada kesembuhan pasien.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+                            <div>
+                                <strong>Dokter Berpengalaman</strong>
+                                <p style="font-size: 0.9rem; margin-bottom: 0;">Ahli di bidang spesialisnya.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="layanan" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title">Layanan Unggulan Kami</h2>
+            <p class="section-subtitle">Beragam spesialisasi medis dalam satu atap untuk kenyamanan Anda.</p>
+            <div class="layanan-grid">
+                <div class="layanan-card">
+                    <div class="layanan-icon"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-1.99.9-1.99 2L3 19c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-8 14H9v-2h2v2zm0-4H9V7h2v6zm4 4h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg></div>
+                    <h3>Poli Umum</h3>
+                    <p>Pemeriksaan kesehatan dasar, diagnosa, dan penanganan keluhan medis ringan hingga sedang oleh dokter umum.</p>
+                </div>
+                <div class="layanan-card">
+                    <div class="layanan-icon"><svg viewBox="0 0 24 24"><path d="M12 3c-4.97 0-9 4.03-9 9 0 2.12.74 4.07 1.97 5.61.18.23.49.27.72.1.23-.17.26-.48.09-.7C4.69 15.65 4 13.9 4 12c0-4.41 3.59-8 8-8s8 3.59 8 8-3.59 8-8 8c-1.21 0-2.35-.28-3.37-.77-.24-.12-.53-.02-.65.22-.12.24-.02.53.22.65C10.37 20.67 11.16 21 12 21c4.97 0 9-4.03 9-9s-4.03-9-9-9zm-1 4v5.25l4.5 2.67.75-1.23-3.75-2.22V7h-1.5z"/></svg></div>
+                    <h3>Poli Gigi</h3>
+                    <p>Perawatan kesehatan gigi dan mulut komprehensif, mulai dari pembersihan karang gigi hingga tindakan estetika.</p>
+                </div>
+                <div class="layanan-card">
+                    <div class="layanan-icon"><svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg></div>
+                    <h3>Poli KIA</h3>
+                    <p>Kesehatan Ibu dan Anak. Konsultasi kehamilan, imunisasi, dan pemantauan tumbuh kembang balita.</p>
+                </div>
+                <div class="layanan-card">
+                    <div class="layanan-icon"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 9h-2V7h-2v5H6v2h2v5h2v-5h2v-2z"/></svg></div>
+                    <h3>Laboratorium</h3>
+                    <p>Fasilitas penunjang medis untuk tes darah, urine, dan pemeriksaan biokimia lainnya dengan hasil cepat dan akurat.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="jadwal" class="section-padding jadwal">
+        <div class="container">
+            <h2 class="section-title">Jam Operasional Layanan</h2>
+            <p class="section-subtitle">Kami siap melayani Anda di waktu berikut</p>
+            <div class="jadwal-container">
+                <div class="jadwal-row"><span>Senin - Jumat</span><span>08.00 - 20.00 WIB</span></div>
+                <div class="jadwal-row"><span>Sabtu</span><span>08.00 - 14.00 WIB</span></div>
+                <div class="jadwal-row"><span>Minggu & Hari Libur</span><span>Tutup (Kecuali IGD)</span></div>
+                <div class="jadwal-row highlight"><span>Instalasi Gawat Darurat (IGD)</span><span>Buka 24 Jam</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="dokter" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Tim Dokter Kami</h2>
+            <p class="section-subtitle">Ditangani langsung oleh para tenaga medis profesional dan berdedikasi.</p>
+            <div class="dokter-grid">
+                <div class="dokter-card">
+                    <div class="dokter-img"><svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg></div>
+                    <div class="dokter-info">
+                        <h3>dr. Andi Susanto, Sp.PD</h3>
+                        <span class="dokter-spesialis">Spesialis Penyakit Dalam</span>
+                        <div class="dokter-jadwal"><strong>Jadwal Praktik:</strong> Senin, Rabu, Jumat (14.00 - 18.00)</div>
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">Berpengalaman lebih dari 10 tahun menangani kasus penyakit dalam dengan pendekatan komprehensif.</p>
+                    </div>
+                </div>
+                <div class="dokter-card">
+                    <div class="dokter-img"><svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg></div>
+                    <div class="dokter-info">
+                        <h3>drg. Budi Santoso</h3>
+                        <span class="dokter-spesialis">Dokter Gigi</span>
+                        <div class="dokter-jadwal"><strong>Jadwal Praktik:</strong> Selasa, Kamis, Sabtu (09.00 - 13.00)</div>
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">Ahli dalam bedah mulut minor dan perawatan ortodonti dasar, mengutamakan kenyamanan pasien.</p>
+                    </div>
+                </div>
+                <div class="dokter-card">
+                    <div class="dokter-img"><svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg></div>
+                    <div class="dokter-info">
+                        <h3>dr. Citra Lestari</h3>
+                        <span class="dokter-spesialis">Dokter Umum</span>
+                        <div class="dokter-jadwal"><strong>Jadwal Praktik:</strong> Senin s/d Jumat (08.00 - 14.00)</div>
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">Melayani konsultasi kesehatan dasar, medical check-up, dan penanganan medis preventif sehari-hari.</p>
+                    </div>
+                </div>
+                <div class="dokter-card">
+                    <div class="dokter-img"><svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg></div>
+                    <div class="dokter-info">
+                        <h3>dr. Siti Aminah, Sp.A</h3>
+                        <span class="dokter-spesialis">Spesialis Anak</span>
+                        <div class="dokter-jadwal"><strong>Jadwal Praktik:</strong> Selasa, Kamis, Jumat (10.00 - 14.00)</div>
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">Berdedikasi tinggi dalam memantau tumbuh kembang, imunisasi, dan kesehatan anak secara menyeluruh.</p>
+                    </div>
+                </div>
+                <div class="dokter-card">
+                    <div class="dokter-img"><svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg></div>
+                    <div class="dokter-info">
+                        <h3>dr. Wahyu Hidayat, Sp.M</h3>
+                        <span class="dokter-spesialis">Spesialis Mata</span>
+                        <div class="dokter-jadwal"><strong>Jadwal Praktik:</strong> Senin, Rabu, Sabtu (15.00 - 19.00)</div>
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">Mengatasi berbagai gangguan penglihatan dan penyakit mata dengan prosedur terkini yang aman.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="section-padding booking">
+        <div class="container">
+            <h2 class="section-title">Buat Janji Temu</h2>
+            <p class="section-subtitle">Daftar sekarang untuk menghindari antrean panjang di klinik.</p>
+            <div class="booking-container">
+                <form id="bookingForm">
+                    <div class="form-group">
+                        <label for="namaLengkap">Nama Lengkap</label>
+                        <input type="text" id="namaLengkap" class="form-control" placeholder="Masukkan nama sesuai KTP" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nomorHP">Nomor WhatsApp / HP</label>
+                            <input type="tel" id="nomorHP" class="form-control" placeholder="Contoh: 08123456789" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="pilihDokter">Pilih Dokter/Poli</label>
+                            <select id="pilihDokter" class="form-control" required>
+                                <option value="" disabled selected>-- Pilih Dokter --</option>
+                                <option value="dr. Andi (Penyakit Dalam)">dr. Andi Susanto, Sp.PD (Penyakit Dalam)</option>
+                                <option value="drg. Budi (Gigi)">drg. Budi Santoso (Gigi)</option>
+                                <option value="dr. Citra (Umum)">dr. Citra Lestari (Umum)</option>
+                                <option value="dr. Siti (Anak)">dr. Siti Aminah, Sp.A (Anak)</option>
+                                <option value="dr. Wahyu (Mata)">dr. Wahyu Hidayat, Sp.M (Mata)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="tanggalBooking">Tanggal Kunjungan</label>
+                            <input type="date" id="tanggalBooking" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="jamBooking">Perkiraan Jam</label>
+                            <select id="jamBooking" class="form-control" required>
+                                <option value="" disabled selected>-- Pilih Waktu --</option>
+                                <option value="08:00 - 10:00">08:00 - 10:00</option>
+                                <option value="10:00 - 12:00">10:00 - 12:00</option>
+                                <option value="13:00 - 15:00">13:00 - 15:00</option>
+                                <option value="15:00 - 17:00">15:00 - 17:00</option>
+                                <option value="18:00 - 20:00">18:00 - 20:00</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="keluhan">Keluhan Singkat</label>
+                        <textarea id="keluhan" class="form-control" placeholder="Jelaskan secara singkat gejala atau keluhan yang dirasakan..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-submit">Kirim Jadwal Janji Temu</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak" class="section-padding kontak">
+        <div class="container">
+            <h2 class="section-title">Hubungi Kami</h2>
+            <p class="section-subtitle">Kami siap membantu menjawab pertanyaan Anda terkait layanan medis.</p>
+            <div class="kontak-grid">
+                <div class="kontak-item">
+                    <div class="kontak-icon"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg></div>
+                    <h3>Alamat</h3>
+                    <p style="color: var(--text-muted); margin-top: 10px;">Kawasan Strategis Kesehatan Sidoarjo<br>Sidoarjo, Jawa Timur</p>
+                </div>
+                <div class="kontak-item">
+                    <div class="kontak-icon" style="background-color: var(--accent-green);">
+                        <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    </div>
+                    <h3>Telepon / Chat</h3>
+                    <a href="https://wa.me/6281358575579?text=Halo%20Admin%20PLK%20Sidoarjo,%20saya%20ingin%20bertanya%20seputar%20layanan%20kesehatan" target="_blank" class="wa-link">
+                        0813 5857 5579 <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+                    </a>
+                </div>
+                <div class="kontak-item">
+                    <div class="kontak-icon"><svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></div>
+                    <h3>Email</h3>
+                    <p style="color: var(--text-muted); margin-top: 10px; font-weight: 600;">muhammadrizqilw@gmail.com</p>
+                </div>
+            </div>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d472.0044617699736!2d112.73056700082066!3d-7.407750284552185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7e53e858ef8b7%3A0xd4711dd4fdde0808!2sFoto%20Copy%20Harapan%20Indah!5e0!3m2!1sen!2sid!4v1775579378066!5m2!1sen!2sid"
+                    style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="brand" style="color: var(--bg-white);">
+                    <svg viewBox="0 0 24 24" style="fill: var(--bg-white);"><path d="M19 3H5C3.89543 3 3 3.89543 3 5V19C3 20.1046 3.89543 21 5 21H19C20.1046 21 21 20.1046 21 19V5C21 3.89543 20.1046 3 19 3Z" fill="currentColor" fill-opacity="0.2"/><path d="M16 10.5H13.5V8C13.5 7.17157 12.8284 6.5 12 6.5C11.1716 6.5 10.5 7.17157 10.5 8V10.5H8C7.17157 10.5 6.5 11.1716 6.5 12C6.5 12.8284 7.17157 13.5 8 13.5H10.5V16C10.5 16.8284 11.1716 17.5 12 17.5C12.8284 17.5 13.5 16.8284 13.5 16V13.5H16C16.8284 13.5 17.5 12.8284 17.5 12C17.5 11.1716 16.8284 10.5 16 10.5Z" fill="currentColor"/></svg>                    PLK Sidoarjo
+                </div>
+                <p style="opacity: 0.8; font-size: 0.9rem;">Layanan Kesehatan Prima Berbasis Kepercayaan dan Profesionalisme.</p>
+            </div>
+            <p style="opacity: 0.6; font-size: 0.85rem;">© 2026 PLK Sidoarjo. All rights reserved. Designed for healthcare.</p>
+        </div>
+    </footer>
+
+    <div id="notification">
+        <svg style="width: 20px; height: 20px; fill: white;" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+        <span>Terima kasih! Jadwal booking Anda telah kami terima. Admin kami akan segera menghubungi via WhatsApp.</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
